@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.page {
+  display: inline-block;
+  background-color: #FCE9C9; /* 学号5要求的蜂蜜金 */
+  box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+  text-align: left;
+  max-width: 720px;
+}
+h1,h2,h3,h4,h5,h6 { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; margin: 8px 12px; }
+div table a { text-decoration: underline; font-weight: bold; } /* 后代选择器：div -> table -> a */
+a:link { color: #c0392b; text-decoration: none; }
+a:visited { color: #7f8c8d; }
+a:hover { text-decoration: underline; }
+a:active { opacity: 0.85; }
+p#intro { font-size: 1.15em; font-weight: 700; color: #8a4b10; } /* ID 选择器，强调重要提示 */
+a.red { color: #e74c3c; font-weight: 700; }
+a.blue { color: #2a85d8; font-weight: 700; }
+p::first-letter { font-size: 1.8em; font-weight: 700; }
+div::first-line { text-transform: capitalize; }
+.notice { font-size: 0.95em; margin: 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- 顶部标题区 -->
+  <div>
+    <h1>亲子故事会 · Kids Story Time — 多多的魔法书</h1>
+  </div>
+
+  <!-- 活动介绍区 -->
+  <div>
+    <h2 id="intro">温暖的故事时光</h2>
+    <p>孩子们和家长围坐在柔和的灯光下，翻开一本书，音节像软软的棉花糖，慢慢融化在耳畔。</p>
+    <p>我们邀请有爱心的家长与孩子一起来参加短故事、亲子朗读与简单的小手工，让每一个瞬间都充满童趣与温暖。</p>
+    <p id="intro">重要提示：请家长全程陪同，并为孩子准备一件喜爱的玩偶或毯子，活动现场将提供绘本与少量手工材料。</p>
+  </div>
+
+  <!-- 活动报名信息表格区 -->
+  <div>
+    <h3>活动报名信息</h3>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <tr>
+        <th>姓名</th><th>年龄</th><th>阅读状态</th><th>备注</th>
+      </tr>
+      <tr>
+        <td>多多</td><td>5</td><td>聆听中</td><td><a href="https://cocostepon.github.io/job3/job3.html">在线咨询</a></td>
+      </tr>
+      <tr>
+        <td>球球</td><td>4</td><td>专注中</td><td>喜欢翻页</td>
+      </tr>
+      <tr>
+        <td>李妈妈</td><td>32</td><td>松弛中</td><td>陪同家长</td>
+      </tr>
+      <tr>
+        <td>小安</td><td>6</td><td>聆听中</td><td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">往期照片</a></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 页面链接区 -->
+  <div>
+    <div>
+      <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">往期活动照片</a><br>
+      <a class="blue" href="https://cocostepon.github.io/job3/job3.html">在线咨询活动详情</a>
+    </div>
+  </div>
+
+  <!-- 底部公告区 -->
+  <div class="notice">
+    <p>温馨公告一：请家长在活动开始前 10 分钟入场，让孩子有时间适应环境。<br></p>
+    <p>温馨公告二：活动会准备绘本与简单材料，欢迎宝宝带上喜欢的小玩偶一同参与。<br></p>
+    <p>温馨公告三：如遇特殊情况请提前联系组织者，我们会尽力安排合适替代时段。<br></p>
+  </div>
+
+</div>
+</body>
+</html>
